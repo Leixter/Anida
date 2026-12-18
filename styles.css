@@ -1,3 +1,11 @@
+/* ===== Tipografías de Anida ===== */
+@font-face { font-family: "Zain"; src: url("fonts/Zain-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; size-adjust: 112%; }
+@font-face { font-family: "Zain"; src: url("fonts/Zain-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; size-adjust: 112%; }
+@font-face { font-family: "Zain"; src: url("fonts/Zain-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; size-adjust: 112%; }
+@font-face { font-family: "Zain"; src: url("fonts/Zain-Bold.ttf") format("truetype"); font-weight: 600 700; font-style: normal; font-display: swap; size-adjust: 112%; }
+@font-face { font-family: "Zain"; src: url("fonts/Zain-ExtraBold.ttf") format("truetype"); font-weight: 800 900; font-style: normal; font-display: swap; size-adjust: 112%; }
+@font-face { font-family: "Kobuzan"; src: url("fonts/kobuzan-cy-grotesk-grand-dark.otf") format("opentype"); font-weight: 100 900; font-style: normal; font-display: swap; }
+
 /* ===== Colores y tipografías (cámbialos aquí) ===== */
 :root {
   --teal: #69d7d0;
@@ -9,15 +17,16 @@
   --peach: #fde5b4;
   --lilac: #d2b8d2;
   --ink: #1d1a22;
-  --font: "Fredoka", "Trebuchet MS", sans-serif;
-  --display: "Chewy", "Fredoka", cursive;
+  --font: "Zain", "Trebuchet MS", sans-serif;
+  --display: "Kobuzan", "Zain", sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { font-family: var(--font); font-weight: 300; color: var(--ink); background: #fff; line-height: 1.35; overflow-x: hidden; }
+body { font-family: var(--font); font-weight: 400; color: var(--ink); background: #fff; line-height: 1.35; overflow-x: hidden; }
 a { color: inherit; text-decoration: none; }
-h1, h2, h3 { font-weight: 400; line-height: 1.12; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.12; }
+h1 *, h2 *, h3 * { font-weight: inherit; }
 strong { font-weight: 600; }
 .wrap { width: min(1220px, 100% - 48px); margin-inline: auto; position: relative; }
 .t-purple { color: var(--purple); }
@@ -343,3 +352,21 @@ strong { font-weight: 600; }
   .fondo-hero.cargada ~ .shape { display: block; }
   .start__character { width: 100%; margin-left: 0; }
 }
+
+/* ===== Ajuste de títulos para Kobuzan (es ancha y pesada) ===== */
+h1, h2, h3 { letter-spacing: -0.012em; line-height: 1.12; }
+.hero-home h1 { font-size: clamp(32px, 3.7vw, 54px); font-weight: 400; line-height: 1.1; }
+.hero-prod h1 { font-size: clamp(30px, 3.9vw, 56px); line-height: 1.08; text-transform: none; }
+.page-hero h1 { font-size: clamp(30px, 3.5vw, 52px); }
+.start h2 { font-size: clamp(22px, 2.1vw, 31px); }
+.safe h2, .guide h2 { font-size: clamp(24px, 2.6vw, 37px); }
+.listen h2 { font-size: clamp(26px, 2.8vw, 40px); }
+.section h2, .merch h2, .help h2 { font-size: clamp(24px, 2.3vw, 33px); }
+.band h2, .page-hero + .section h2 { font-size: clamp(24px, 2.5vw, 34px); }
+.topic h3 { font-size: 23px; min-height: 60px; }
+.steps h3 { font-size: 16px; }
+.value h3, .guide-card h3 { font-size: 20px; }
+.card--book h3 { font-size: 19px; font-weight: 400; }
+.card h3 { font-size: 15px; }
+.merch__cards h3 { font-size: 14px; }
+@media (max-width: 700px) { .topic h3 { font-size: 17px; min-height: 0; } }
