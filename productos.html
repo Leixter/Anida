@@ -7,6 +7,7 @@
 <link rel="preload" href="fonts/kobuzan-cy-grotesk-grand-dark.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="animaciones.css">
+<link rel="stylesheet" href="carrito.css">
 </head>
 <body>
 
@@ -23,7 +24,7 @@
     </nav>
     <a class="cart" href="#" aria-label="Carrito">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h16l-1 13H5zM8 8V6a4 4 0 0 1 8 0v2"/></svg>
-      <b>1</b><span>Carrito</span>
+      <b hidden>0</b><span>Carrito</span>
     </a>
   </div>
 </header>
@@ -39,8 +40,9 @@
       <p>Cuentos, guías y juegos para acercarnos a lo que sienten. Encuentra un punto de partida para compartir en familia.</p>
     </div>
     <div class="hero-prod__art">
-      <div class="img cover" data-img="portada-productos-1" data-alt="Foto de producto 1" role="img" aria-label="Foto de producto 1"></div>
-      <div class="img cover" data-img="portada-productos-2" data-alt="Foto de producto 2" role="img" aria-label="Foto de producto 2"></div>
+      <div class="img" data-img="cuento-casa-de-goma" data-alt="Libro La Casa de Goma" role="img" aria-label="Libro La Casa de Goma"></div>
+      <div class="img" data-img="cuento-hilo-invisible" data-alt="Libro Las Huellas de Milo" role="img" aria-label="Libro Las Huellas de Milo"></div>
+      <div class="img" data-img="cuento-burbuja-de-mia" data-alt="Libro La Burbuja de Mía" role="img" aria-label="Libro La Burbuja de Mía"></div>
     </div>
   </div>
 </section>
@@ -65,7 +67,7 @@
         <div class="card__media"><div class="img" data-img="kit-raices-viajeras" data-alt="Kit Raíces viajeras" role="img" aria-label="Kit Raíces viajeras"></div></div>
         <div class="card__body">
           <h3>Kit completo<br><strong>Divorcio y Migración</strong></h3>
-          <p>Cuento “La Casa De Goma” • Guía para padres para acompañar el divorcio y migración • Juego de cartas para entender el tema • Bolsa de productos • 1 objeto merch al azar</p>
+          <p>Cuento “La Casa de Goma” • Guía para padres para acompañar el divorcio y migración • Juego de cartas para entender el tema • Bolsa de productos • 1 objeto merch al azar</p>
           <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
         </div>
       </article>
@@ -90,11 +92,11 @@
     <div class="cards">
       <article class="card card--book" style="--c:var(--mint)">
         <span class="card__tag">Cuento</span>
-        <div class="card__media"><div class="img" data-img="cuento-casa-de-goma" data-alt="La Casa De Goma" role="img" aria-label="La Casa De Goma"></div></div>
+        <div class="card__media"><div class="img" data-img="cuento-casa-de-goma" data-alt="La Casa de Goma" role="img" aria-label="La Casa de Goma"></div></div>
         <div class="card__body">
-          <h3>La Casa De Goma</h3>
+          <h3>La Casa de Goma</h3>
           <p>Cuento para transitar el divorcio y la migración</p>
-          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir</button></div>
         </div>
       </article>
       <article class="card card--book" style="--c:var(--peach)">
@@ -103,7 +105,7 @@
         <div class="card__body">
           <h3>Las Huellas de Milo</h3>
           <p>Cuento para transitar el duelo.</p>
-          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir</button></div>
         </div>
       </article>
       <article class="card card--book" style="--c:var(--lilac)">
@@ -112,7 +114,7 @@
         <div class="card__body">
           <h3>La Burbuja de Mía</h3>
           <p>Cuento para conocer de la sexualidad y la neurodivergencia</p>
-          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir</button></div>
         </div>
       </article>
     </div>
@@ -128,28 +130,20 @@
       <p>Merchandising pensado para llevar las emociones fuera del libro: a la escuela, de viaje o a cualquier rincón donde necesiten ser nombradas.</p>
     </div>
     <div class="merch__cards">
-        <article class="card" style="--c:var(--yellow)">
+        <article class="card" style="--c:var(--red)">
           <span class="card__tag">Merch</span>
           <div class="card__media"><div class="img" data-img="merch-bolsa" data-alt="Bolsa" role="img" aria-label="Bolsa"></div></div>
           <div class="card__body">
             <h3>Bolsa <span class="t-purple">“Aquí caben mis emociones”</span></h3>
-            <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
-          </div>
-        </article>
-        <article class="card" style="--c:var(--red)">
-          <span class="card__tag">Merch</span>
-          <div class="card__media"><div class="img" data-img="merch-cuaderno" data-alt="Cuaderno" role="img" aria-label="Cuaderno"></div></div>
-          <div class="card__body">
-            <h3>Cuaderno <span class="t-purple">de todas mis emociones</span></h3>
-            <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+            <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir</button></div>
           </div>
         </article>
         <article class="card" style="--c:var(--yellow)">
           <span class="card__tag">Merch</span>
-          <div class="card__media"><div class="img" data-img="merch-pegatinas" data-alt="Set de pegatinas" role="img" aria-label="Set de pegatinas"></div></div>
+          <div class="card__media card__media--full"><div class="img cover" data-img="merch-pegatinas" data-alt="Set de pegatinas" role="img" aria-label="Set de pegatinas"></div></div>
           <div class="card__body">
             <h3>Set de pegatinas <span class="t-purple">“Hoy me siento”</span></h3>
-            <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+            <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir</button></div>
           </div>
         </article>
     </div>
@@ -186,5 +180,6 @@
 
 <script src="imagenes.js"></script>
 <script src="animaciones.js"></script>
+<script src="carrito.js"></script>
 </body>
 </html>

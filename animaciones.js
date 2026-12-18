@@ -25,13 +25,3 @@ if ("IntersectionObserver" in window) {
     observador.observe(bloque);
   });
 }
-
-document.querySelectorAll("[data-add]").forEach((boton) => {
-  boton.addEventListener("click", () => {
-    if (sinMovimiento) return;
-    document.querySelector(".cart b").animate(
-      [{ scale: 1 }, { scale: 1.35 }, { scale: 1 }],
-      { duration: 250, easing: "cubic-bezier(0.23, 1, 0.32, 1)" }
-    );
-  });
-});
