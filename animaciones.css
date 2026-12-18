@@ -1,0 +1,43 @@
+/* ===== Animaciones (puedes ajustar o quitar este archivo) ===== */
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+
+/* 1. Portada: entra escalonada al cargar */
+.hero-home__text > *, .hero-prod__text > *, .hero-home__art, .hero-prod__art, .features li {
+  animation: entrar 600ms var(--ease-out) backwards;
+}
+.hero-home__text > :nth-child(2), .hero-prod__text > :nth-child(2) { animation-delay: 70ms; }
+.hero-home__text > :nth-child(3) { animation-delay: 140ms; }
+.hero-home__art, .hero-prod__art { animation-delay: 160ms; }
+.features li:nth-child(1) { animation-delay: 220ms; }
+.features li:nth-child(2) { animation-delay: 280ms; }
+.features li:nth-child(3) { animation-delay: 340ms; }
+@keyframes entrar { from { opacity: 0; translate: 0 16px; } }
+
+/* 2. Al bajar aparecen, al subir se desvanecen (lo controla animaciones.js) */
+.revelar.revelar {
+  transition:
+    opacity 550ms var(--ease-out) var(--retraso, 0ms),
+    translate 550ms var(--ease-out) var(--retraso, 0ms),
+    transform 200ms var(--ease-out), box-shadow 200ms ease,
+    scale 160ms var(--ease-out), filter 160ms ease;
+}
+.revelar.oculto { opacity: 0; translate: 0 28px; }
+
+/* 3. Botones: respuesta al clic */
+.btn { transition: scale 160ms var(--ease-out), filter 160ms ease; }
+.btn:active { scale: 0.97; }
+
+/* 4. Tarjetas: se levantan con el ratón (no en pantallas táctiles) */
+.card, .topic { transition: transform 200ms var(--ease-out), box-shadow 200ms ease; }
+@media (hover: hover) and (pointer: fine) {
+  .card:hover, .topic:hover { transform: translateY(-6px); box-shadow: 0 12px 28px rgba(60, 30, 80, .14); }
+}
+
+/* Menos movimiento: solo aparecen suavemente, sin desplazarse */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  @keyframes entrar { from { opacity: 0; } }
+  .btn:active { scale: 1; }
+  .card:hover, .topic:hover { transform: none; }
+  .revelar.oculto { translate: none; }
+}

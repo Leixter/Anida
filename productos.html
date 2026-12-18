@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anida · Productos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="animaciones.css">
+</head>
+<body>
+
+<!-- ===== CABECERA ===== -->
+<div class="topbar">Envíos gratuitos en pedidos superiores a $45</div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo-nav" href="index.html"><div class="img logo" data-img="logo" data-alt="Anida" role="img" aria-label="Anida"></div></a>
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html" aria-current="page">Productos</a>
+      <a href="marca.html">Nuestra marca</a>
+      <a href="familias.html">Para familias</a>
+    </nav>
+    <a class="cart" href="#" aria-label="Carrito">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h16l-1 13H5zM8 8V6a4 4 0 0 1 8 0v2"/></svg>
+      <b>1</b><span>Carrito</span>
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== 1. PORTADA ===== -->
+<section class="hero-prod">
+  <svg class="shape" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 -20H1460V262C1320 272 1200 235 1000 248C880 258 728 282 726 350C728 408 818 385 806 442C790 525 600 545 420 548C260 550 120 590 -20 590Z"/></svg>
+  <div class="wrap">
+    <div class="hero-prod__text">
+      <h1>Historias para <span>acompañar</span></h1>
+      <p>Cuentos, guías y juegos para acercarnos a lo que sienten. Encuentra un punto de partida para compartir en familia.</p>
+    </div>
+    <div class="hero-prod__art">
+      <div class="img cover" data-img="portada-productos-1" data-alt="Foto de producto 1" role="img" aria-label="Foto de producto 1"></div>
+      <div class="img cover" data-img="portada-productos-2" data-alt="Foto de producto 2" role="img" aria-label="Foto de producto 2"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2. KITS ===== -->
+<section class="section kits">
+  <div class="wrap">
+    <h2>Todo lo necesario para <strong class="t-purple">empezar juntos</strong></h2>
+    <p class="section__sub">Kits de acompañamiento</p>
+    <div class="cards">
+      <article class="card" style="--c:var(--mint)">
+        <span class="card__tag">Kit Lazos invisibles</span>
+        <div class="card__media"><div class="img" data-img="kit-lazos-invisibles" data-alt="Kit Lazos invisibles" role="img" aria-label="Kit Lazos invisibles"></div></div>
+        <div class="card__body">
+          <h3>Kit completo <strong>| Duelo</strong></h3>
+          <p>Cuento “El Hilo Invisible” • Guía para padres para acompañar el duelo • Juego de cartas para entender el tema • Bolsa de productos • 1 objeto merch al azar</p>
+          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+        </div>
+      </article>
+      <article class="card" style="--c:var(--peach)">
+        <span class="card__tag">Kit Raíces viajeras</span>
+        <div class="card__media"><div class="img" data-img="kit-raices-viajeras" data-alt="Kit Raíces viajeras" role="img" aria-label="Kit Raíces viajeras"></div></div>
+        <div class="card__body">
+          <h3>Kit completo<br><strong>Divorcio y Migración</strong></h3>
+          <p>Cuento “La Casa De Goma” • Guía para padres para acompañar el divorcio y migración • Juego de cartas para entender el tema • Bolsa de productos • 1 objeto merch al azar</p>
+          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+        </div>
+      </article>
+      <article class="card" style="--c:var(--lilac)">
+        <span class="card__tag">Kit Ser y sentir</span>
+        <div class="card__media"><div class="img" data-img="kit-ser-y-sentir" data-alt="Kit Ser y sentir" role="img" aria-label="Kit Ser y sentir"></div></div>
+        <div class="card__body">
+          <h3>Kit completo<br><strong>Neurodivergencia y Sexualidad</strong></h3>
+          <p>Cuento “La Burbuja de Mía” • Guía para padres para acompañar la neurodivergencia y la sexualidad • Juego de cartas para entender el tema • Bolsa de productos • 1 objeto merch al azar</p>
+          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. CUENTOS SUELTOS ===== -->
+<section class="section singles">
+  <div class="wrap">
+    <h2>Elige solo aquello <strong class="t-purple">que necesitas ahora</strong></h2>
+    <p class="section__sub">Cuentos, guías y juegos disponibles por separado para completar su biblioteca o acompañar una situación concreta.</p>
+    <div class="cards">
+      <article class="card card--book" style="--c:var(--mint)">
+        <span class="card__tag">Cuento</span>
+        <div class="card__media"><div class="img" data-img="cuento-casa-de-goma" data-alt="La Casa De Goma" role="img" aria-label="La Casa De Goma"></div></div>
+        <div class="card__body">
+          <h3>La Casa De Goma</h3>
+          <p>Cuento para transitar el divorcio y la migración</p>
+          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+        </div>
+      </article>
+      <article class="card card--book" style="--c:var(--peach)">
+        <span class="card__tag">Cuento</span>
+        <div class="card__media"><div class="img" data-img="cuento-hilo-invisible" data-alt="El Hilo Invisible" role="img" aria-label="El Hilo Invisible"></div></div>
+        <div class="card__body">
+          <h3>El Hilo Invisible</h3>
+          <p>Cuento para transitar el duelo.</p>
+          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+        </div>
+      </article>
+      <article class="card card--book" style="--c:var(--lilac)">
+        <span class="card__tag">Cuento</span>
+        <div class="card__media"><div class="img" data-img="cuento-burbuja-de-mia" data-alt="La Burbuja de Mía" role="img" aria-label="La Burbuja de Mía"></div></div>
+        <div class="card__body">
+          <h3>La Burbuja de Mía</h3>
+          <p>Cuento para conocer de la sexualidad y la neurodivergencia</p>
+          <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. MERCH + AYUDA ===== -->
+<section class="merch">
+  <svg class="shape" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 -20H1460V10C1240 20 1050 50 880 100C720 148 626 205 632 292C636 372 722 388 715 466C706 562 500 566 300 560C180 556 80 548 -20 552Z"/></svg>
+  <div class="wrap merch__grid">
+    <div class="merch__text">
+      <h2>Pequeños <strong class="t-red">recordatorios</strong><br>para el día a día</h2>
+      <p>Merchandising pensado para llevar las emociones fuera del libro: a la escuela, de viaje o a cualquier rincón donde necesiten ser nombradas.</p>
+    </div>
+    <div class="merch__cards">
+        <article class="card" style="--c:var(--yellow)">
+          <span class="card__tag">Merch</span>
+          <div class="card__media"><div class="img" data-img="merch-bolsa" data-alt="Bolsa" role="img" aria-label="Bolsa"></div></div>
+          <div class="card__body">
+            <h3>Bolsa <span class="t-purple">“Aquí caben mis emociones”</span></h3>
+            <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+          </div>
+        </article>
+        <article class="card" style="--c:var(--red)">
+          <span class="card__tag">Merch</span>
+          <div class="card__media"><div class="img" data-img="merch-cuaderno" data-alt="Cuaderno" role="img" aria-label="Cuaderno"></div></div>
+          <div class="card__body">
+            <h3>Cuaderno <span class="t-purple">de todas mis emociones</span></h3>
+            <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+          </div>
+        </article>
+        <article class="card" style="--c:var(--yellow)">
+          <span class="card__tag">Merch</span>
+          <div class="card__media"><div class="img" data-img="merch-pegatinas" data-alt="Set de pegatinas" role="img" aria-label="Set de pegatinas"></div></div>
+          <div class="card__body">
+            <h3>Set de pegatinas <span class="t-purple">“Hoy me siento”</span></h3>
+            <div class="card__foot"><b>$32.90</b><button class="btn" type="button" data-add>Añadir Kit</button></div>
+          </div>
+        </article>
+    </div>
+  </div>
+  <div class="wrap help">
+    <div class="img help__art" data-img="ninos-conversando" data-alt="Dos niños conversando" role="img" aria-label="Dos niños conversando"></div>
+    <div>
+      <p>¿No sabes cuál elegir?</p>
+      <h2>Podemos<br><strong class="t-red">encontrarlo juntos</strong></h2>
+      <p>Cuéntanos brevemente qué estás viviendo y te orientaremos hacia el recurso más adecuado, sin juicios y con total cuidado.</p>
+      <a class="btn btn-yellow" href="#contacto">Explorar recursos</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== PIE ===== -->
+<footer class="footer" id="contacto">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="img logo" data-img="logo-blanco" data-alt="Anida" role="img" aria-label="Anida"></div>
+      <p>Historias y recursos para hablar de lo que importa.</p>
+    </div>
+    <nav>
+      <a href="productos.html">Productos</a>
+      <a href="marca.html">Nuestra marca</a>
+      <a href="familias.html">Para familias</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <small>© 2025 Nida Editorial · Hecho con cuidado para familias reales.</small>
+  </div>
+</footer>
+
+<script src="imagenes.js"></script>
+<script src="animaciones.js"></script>
+</body>
+</html>
